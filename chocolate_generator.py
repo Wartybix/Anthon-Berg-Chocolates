@@ -6,7 +6,7 @@ CHOCOLATE_DIR = os.path.dirname(__file__) #Directory of chocolate python file
 EATEN_FILE = CHOCOLATE_DIR + "/eaten.txt"
 
 CHOCS = {"Malibu", "Cointreau", "Southern Comfort", "Vodka", "Remy Martin",
-         "Matusalem", "Kahlua", "Famous Grouse"}
+         "Matusalem", "Kahlua", "Luxardo"}
 
 eaten = set()
 
